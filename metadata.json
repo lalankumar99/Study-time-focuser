@@ -1,0 +1,6 @@
+{
+  "name": "Study Focus Pro",
+  "description": "Advanced Android study productivity, smart alarm scheduler, app focus guard, Pomodoro timer, and analytics suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

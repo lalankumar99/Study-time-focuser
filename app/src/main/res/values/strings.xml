@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Study Focus Pro</string>
+    <string name="accessibility_service_description">Study Focus Pro uses this optional Accessibility Service strictly during active Level 2 Strict Focus sessions—only after your explicit consent—to detect when you switch to a user-selected distracting app and show a friendly reminder to return to your study session. No keystrokes, personal data, or screen content are ever read, stored, or transmitted.</string>
+    <string name="device_admin_description">Optional Device Administrator receiver for Level 3 Dedicated Device Kiosk (Lock Task) Mode on managed study tablets.</string>
+    <string name="notification_channel_alarm_name">Study Session Alarms</string>
+    <string name="notification_channel_alarm_desc">High-priority alarms and pre-session reminders for scheduled study blocks</string>
+    <string name="notification_channel_focus_name">Active Focus &amp; Timer</string>
+    <string name="notification_channel_focus_desc">Ongoing study timer, Pomodoro progress, and strict focus guard alerts</string>
+</resources>
